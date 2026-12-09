@@ -51,3 +51,5 @@ sonar-project.properties
 build/
 android/build/
 .dart_tool/
+
+android/local.properties
